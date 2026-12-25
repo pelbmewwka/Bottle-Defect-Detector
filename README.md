@@ -61,8 +61,8 @@ AI/
 Клонировать репозиторий:
 
 ```bash
-git clone <ССЫЛКА_НА_РЕПОЗИТОРИЙ>
-cd <НАЗВАНИЕ_ПАПКИ>
+git clone https://github.com/pelbmewwka/Bottle-Defect-Detector
+cd Bottle-Defect-Detector
 ```
 
 Создать виртуальное окружение:
